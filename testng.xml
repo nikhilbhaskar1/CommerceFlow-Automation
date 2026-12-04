@@ -1,0 +1,1 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd"><suite name="CommerceFlow Suite" parallel="false"><test name="UI and API"><classes><class name="com.commerceflow.ui.LoginTests"/><class name="com.commerceflow.ui.CheckoutTests"/><class name="com.commerceflow.api.PostsApiTests"/></classes></test></suite>
